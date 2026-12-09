@@ -10,6 +10,35 @@ readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.11"
 dependencies = ["requests>=2.31,<3", "Pillow>=10,<13"]
+authors = [
+  { name = "LongBanana Authors (TIGER-AI-Lab & Collaborators)" },
+]
+keywords = [
+  "image-generation",
+  "multi-reference",
+  "long-context",
+  "benchmark",
+  "evaluation",
+  "agent-harness",
+  "multimodal",
+  "neurips-2026",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://www.long-banana.com/"
+Repository = "https://github.com/TIGER-AI-Lab/LongBanana"
+Paper = "https://arxiv.org/abs/2611.06856"
+Dataset = "https://huggingface.co/datasets/TIGER-Lab/LongBanana"
+Issues = "https://github.com/TIGER-AI-Lab/LongBanana/issues"
 
 [project.optional-dependencies]
 vertex = ["google-auth>=2.29,<3"]
