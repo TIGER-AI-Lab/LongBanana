@@ -1,5 +1,28 @@
 # Dataset artifact format
 
+## Download and validate a release
+
+Select `open_v1.tar.zst` or `open_v1p5.tar.zst` from the [LongBanana dataset repository](https://huggingface.co/datasets/Kwai-Kolors/LongBanana). Download `SHA256SUMS` at the same dataset revision. The compressed archives are approximately 1.83 GB and 3.33 GB, respectively.
+
+From the download directory, with LongBanana already installed, verify the archive before extracting it. The last command checks the extracted files, expected counts, and evaluation bindings without starting a model or agent runtime.
+
+```bash
+release=open_v1
+archive="${release}.tar.zst"
+awk -v archive="$archive" '$2 == archive' SHA256SUMS | sha256sum -c - &&
+  tar --zstd -xf "$archive" &&
+  python -m longbanana validate-data "$release/manifest.json" --evaluation
+```
+
+Set `release=open_v1p5` to validate the second archive. Save the Hugging Face commit SHA, archive SHA-256, and validator's `fingerprint` with your experiment. These identify the input used for a benchmark result.
+
+| Release | Cases | References | Backgrounds | Evaluation checks |
+| --- | ---: | ---: | ---: | ---: |
+| `open_v1` | 90 | 2,880 | 90 | 4,670 |
+| `open_v1p5` | 90 | 2,880 | 0 | 5,170 |
+
+## Manifest and record structure
+
 Each dataset is independent of the source package. Its `manifest.json` identifies
 the release, revision, checksums, and expected counts:
 

@@ -1,16 +1,16 @@
-# <img src="assets/project-icon-small.png" alt="LongBanana mascot" width="72" height="36"> LongBanana
+# <img src="https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/project-icon-small.png" alt="LongBanana mascot" width="72" height="36"> LongBanana
 
 ## An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis
 
 <p align="center">
-  <a href="#paper-and-citation"><img src="assets/badge-neurips.svg" alt="NeurIPS 2026 — Accepted paper" height="42"></a>
+  <a href="#paper-and-citation"><img src="https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/badge-neurips.svg" alt="NeurIPS 2026 — Accepted paper" height="42"></a>
 </p>
 
 <p align="center">
-  <a href="https://long-banana.com/"><img src="assets/badge-project-page.svg" alt="Project Page" height="42"></a>
-  <a href="https://long-banana.com/gallery/"><img src="assets/badge-gallery.svg" alt="Gallery" height="42"></a>
-  <a href="https://arxiv.org/abs/2611.06856"><img src="assets/badge-arxiv.svg" alt="arXiv Paper" height="42"></a>
-  <a href="https://huggingface.co/datasets/Kwai-Kolors/LongBanana"><img src="assets/badge-dataset.svg" alt="Hugging Face Dataset" height="42"></a>
+  <a href="https://long-banana.com/"><img src="https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/badge-project-page.svg" alt="Project Page" height="42"></a>
+  <a href="https://long-banana.com/gallery/"><img src="https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/badge-gallery.svg" alt="Gallery" height="42"></a>
+  <a href="https://arxiv.org/abs/2611.06856"><img src="https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/badge-arxiv.svg" alt="arXiv Paper" height="42"></a>
+  <a href="https://huggingface.co/datasets/Kwai-Kolors/LongBanana"><img src="https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/badge-dataset.svg" alt="Hugging Face Dataset" height="42"></a>
 </p>
 
 <p align="center"><b>LongBanana has been accepted to NeurIPS 2026.</b></p>
@@ -28,7 +28,7 @@ judging, and a direct Gemini VLM judging baseline. Planning and judging models
 are independently configurable using Gemini, GPT, or Claude. Image generation
 uses **Gemini 3.1 Flash Image**.
 
-![LongBanana task taxonomy](assets/taxonomy.jpg)
+![LongBanana task taxonomy](https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/taxonomy.jpg)
 
 ## Benchmark
 
@@ -53,7 +53,7 @@ The taxonomy describes each task's dominant demand. The three grading dimensions
 used across tasks are **Content Fidelity**, **Relational Binding**, and **Global
 Constraint Satisfaction**.
 
-[![LongBanana task overview](assets/fig1_task_overview_cr_2000.webp)](assets/fig1_task_overview_cr_2000.webp)
+[![LongBanana task overview](https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/fig1_task_overview_cr_2000.webp)](https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/fig1_task_overview_cr_2000.webp)
 
 ## Generation and Evaluation
 
@@ -64,7 +64,7 @@ viewing with a shared generation prompt and Gemini MCP interface. Backend guidan
 is available for optional reading. Agents decide how many generation or editing
 calls to make within the configured execution timeout.
 
-[![LongBanana-Gen RPR architecture](assets/longbanana-gen.webp)](assets/longbanana-gen.pdf)
+[![LongBanana-Gen RPR architecture](https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/longbanana-gen.webp)](https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/longbanana-gen.pdf)
 
 **LongBanana-Eval** judges individual checklist obligations against a generated
 candidate and the references bound to that check. Bindings come from the dataset,
@@ -228,7 +228,7 @@ LongBanana builds on the OpenClaw, Codex, Claude Code, Bubblewrap, and Model Con
 Protocol ecosystems. Code and accompanying documentation are licensed under
 [MIT](LICENSE). Retained third-party notices are in [NOTICE.router](NOTICE.router)
 and [NOTICE.openclaw](NOTICE.openclaw); separately installed runtimes retain their
-own licenses. [Artwork sources](assets/README.md)
+own licenses. [Artwork sources](https://raw.githubusercontent.com/TIGER-AI-Lab/LongBanana/main/assets/README.md)
 identify the project figures and third-party brand marks.
 
 The `open_v1` and `open_v1p5` datasets are licensed separately under
